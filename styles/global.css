@@ -37,5 +37,6 @@ a:hover{
 }
 
 h1, h2, h3{
+    --text: 400 14px/140% var(--font-family);
     font: inherit;
 }
